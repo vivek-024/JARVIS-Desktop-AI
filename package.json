@@ -1,0 +1,48 @@
+{
+  "name": "jarvis-desktop",
+  "version": "1.2.0",
+  "private": true,
+  "description": "J.A.R.V.I.S. • Local voice, hand tracking and holographic desktop HUD",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "dev": "npm run build && npm start",
+    "runtime": "install-electron",
+    "server": "python -m jarvis serve",
+    "doctor": "python -m jarvis doctor",
+    "test": "python -m pytest -q"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@fontsource/orbitron": "^5.2.0",
+    "@react-three/fiber": "^9.3.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.184.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.184.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^5.1.0",
+    "electron": "^45.8.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  },
+  "main": "electron/main.cjs"
+}

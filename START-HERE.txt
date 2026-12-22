@@ -1,0 +1,61 @@
+J.A.R.V.I.S. Desktop 1.2   |   Windows x64   |   Qwen 3.5 4B
+
+UPDATE FROM 1.1
+Close the running app. Copy the contents of the extracted jarvis-desktop
+folder into the folder that contains your existing Start-JARVIS.cmd.
+Merge folders and allow replacement of version 1.1 project files.
+Back up any source edits first. The ZIP has no .env, .venv or private data.
+Start using Start-JARVIS.cmd. No installer or model download is needed.
+Open Settings to verify Local engine v1.2. Check for Command channel ready
+in Activity. To restore window transparency, use Settings.
+
+FRESH INSTALL
+1. Close JARVIS. Extract the whole ZIP into a new writable folder under
+   your profile. Keep the old folder as backup. Do not copy .venv,
+   node_modules or .env. Your default memories and Ollama model are reused.
+   If you changed JARVIS_DATA_DIR, set the same path in the new .env
+   before launch. Leave the original database and its key together.
+2. Start Ollama. Run Install-JARVIS.cmd once while online with Python
+   3.11 or 3.12 (64 bit) and Node 24 with npm installed. Wait for
+   "Installation complete". If only speech fails, retry Setup-Voice.cmd.
+3. Double-click Start-JARVIS.cmd. Connected confirms the Python link.
+   Settings > Check tests whether Ollama lists qwen3.5:4b separately.
+
+TEST ONE THING AT A TIME
+* Type "What time is it?" then press Enter. This bypasses Ollama.
+  Try "Check my CPU and RAM usage" or "Open browser".
+* Commands in the bottom left opens app, playback and close controls.
+  Pick an installed app. /note opens Memory. /weather opens city search.
+  Close actions require confirmation. Save your work first.
+* Open Settings before enabling voice. Select a microphone and output.
+  Try Test speakers and Test mic. Speak during the 2.4-second test.
+  If silent or too quiet, try another endpoint. If already armed,
+  select Sleep first. Device choices apply until restart.
+* Close Settings. Click the mic, choose Enable voice and wait for Armed.
+  Click the mic AGAIN, wait for Listening and say "What time is it?"
+  Or say "Jarvis", wait for the chime and ask. Speech is English.
+  For typed replies turn on Read typed replies while armed in Settings.
+* Enable Hand tracking. Face your whole palm toward the webcam in good
+  light. Look for a moving skeleton. Pinch thumb and index, move and
+  release. If needed stop tracking and select Camera 1 in Settings.
+  In Windows Privacy settings allow desktop apps to use camera and mic.
+  Close other camera apps. The eye icon hides the drawing. Turn hand
+  tracking off to release the webcam.
+* Ask "Write a two-line greeting for ClickLytics" to test Qwen.
+  Initial loading can take time. Text appears as generated. Stop cancels
+  generation. Actions already dispatched may finish. Voice follows the
+  completed reply.
+
+TROUBLESHOOTING
+Close JARVIS and run Check-JARVIS.cmd. Look for CHECK lines. The script
+tests installed components without opening the camera or microphone.
+Missing optional apps affect only those launchers. Redact private paths
+before sharing any errors.
+
+To persist selections edit .env and restart. Set JARVIS_CAMERA_INDEX to
+your camera number. For sound set JARVIS_INPUT_DEVICE and
+JARVIS_OUTPUT_DEVICE to the numbers in Settings without a leading #.
+Try JARVIS_SPEECH_RMS=0.005 if the mic test is too low. Raise to 0.015
+if noise keeps Listening active. For more accurate English transcription
+set JARVIS_WHISPER_MODEL=base.en, close the app and rerun Setup-Voice.cmd.
+Default tiny.en prioritizes speed. See README.md for other platforms.

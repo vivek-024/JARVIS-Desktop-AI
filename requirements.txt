@@ -1,0 +1,11 @@
+# Core server, CLI and local tools. CPython 3.11 or 3.12.
+fastapi==0.168.2
+uvicorn==0.58.0
+websockets==16.1.1
+httpx==0.28.1
+psutil==7.2.2
+pydantic==2.14.4
+pydantic-settings==2.16.4
+cryptography==51.0.1
+keyring>=25.6,<27
+anyio>=4,<5
